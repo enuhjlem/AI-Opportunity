@@ -1,0 +1,6 @@
+{
+  "name": "AI Opportunity Hub",
+  "description": "An internal enterprise platform for executives to discover, evaluate, score, and audit AI use cases with governance, risk, and ethical frameworks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
